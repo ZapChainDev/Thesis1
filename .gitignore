@@ -1,0 +1,15 @@
+# PHP
+*.log
+*.cache
+
+# Sensitive config (copy db.php and add real credentials locally)
+# config/db.php  ← uncomment this once you add real DB credentials
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
